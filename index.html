@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Sua Marca</h2>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="#home" class="nav-link">Início</a>
+                    <a href="#about" class="nav-link">Sobre</a>
+                    <a href="#" class="nav-link">Horários</a>
+                    <a href="#units" class="nav-link">Unidades</a>
+                    <a href="#plans" class="nav-link">Planos</a>
+                    <a href="#contact" class="nav-link">Contato</a>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">ACADEMIA</h1>
+            <p class="hero-subtitle">.</p>
+            <p class="hero-description">Transforme seu corpo, supere seus limites</p>
+            <button class="cta-button" id="plans-btn">
+                <i class="fas fa-dumbbell"></i>
+                Conheça nossos planos
+            </button>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre Nossa Academia</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Estrutura e Equipamentos de Ponta</h3>
+                    <p>Nossa academia conta com os mais modernos equipamentos do mercado, proporcionando a você a melhor experiência em treinamento. Espaços amplos, climatizados e com tecnologia de última geração.</p>
+                    <div class="features">
+                        <div class="feature-item">
+                            <i class="fas fa-dumbbell"></i>
+                            <span>Equipamentos Importados</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-running"></i>
+                            <span>Área Cardiovascular</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-users"></i>
+                            <span>Professores Qualificados</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Horário Flexível</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-images">
+                    <div class="image-grid">
+                        <div class="gym-image">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop" alt="Equipamentos de musculação">
+                        </div>
+                        <div class="gym-image">
+                            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop" alt="Área cardiovascular">
+                        </div>
+                        <div class="gym-image">
+                            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=400&h=300&fit=crop" alt="Espaço de treino funcional">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Horários (Adicionar após a seção Planos e antes do Footer) -->
+<section id="schedule" class="schedule">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Horários de Funcionamento</h2>
+            <div class="title-underline"></div>
+            <p class="section-description">Funcionamos para você todos os dias da semana</p>
+        </div>
+        <div class="schedule-grid">
+            <div class="schedule-card">
+                <div class="day-header">
+                    <i class="fas fa-calendar-day"></i>
+                    <h3>Segunda a Sexta</h3>
+                </div>
+                <div class="time-info">
+                    <div class="time-slot">
+                        <i class="fas fa-clock"></i>
+                        <span>06:00h</span>
+                        <span>22:00h</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="schedule-card">
+                <div class="day-header">
+                    <i class="fas fa-calendar-week"></i>
+                    <h3>Sábado</h3>
+                </div>
+                <div class="time-info">
+                    <div class="time-slot">
+                        <i class="fas fa-clock"></i>
+                        <span>06:00h</span>
+                        <span>22:00h</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="schedule-card">
+                <div class="day-header">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Domingo</h3>
+                </div>
+                <div class="time-info">
+                    <div class="time-slot">
+                        <i class="fas fa-clock"></i>
+                        <span>08:00h</span>
+                        <span>12:00h</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="schedule-card highlight">
+                <div class="day-header">
+                    <i class="fas fa-star"></i>
+                    <h3>Feriados</h3>
+                </div>
+                <div class="time-info">
+                    <div class="time-slot">
+                        <i class="fas fa-clock"></i>
+                        <span>08:00h</span>
+                        <span>12:00h</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="schedule-note">
+            <i class="fas fa-info-circle"></i>
+            <p>Horários especiais podem ser aplicados em datas comemorativas. Consulte nossa equipe para mais informações.</p>
+        </div>
+    </div>
+</section>
+
+    <!-- Unidades Section -->
+    <section id="units" class="units">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossas Unidades</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">Encontre a unidade mais próxima de você</p>
+            </div>
+            <div class="units-grid">
+                <div class="unit-card">
+                    <div class="unit-image">
+                        <img src="imagens/ct.png" alt="Unidade Centro">
+                        <div class="unit-overlay">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                    </div>
+                    <div class="unit-content">
+                        <h3>Unidade 1</h3>
+                        <p>Endereço</p>
+                        <p>Cidade</p>
+                        <div class="unit-features">
+                            <span class="feature-tag">Ampla</span>
+                            <span class="feature-tag">Moderna</span>
+                            <span class="feature-tag">Estacionamento</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="unit-card">
+                    <div class="unit-image">
+                        <img src="imagens/unidade 1.png" alt="Unidade Norte">
+                        <div class="unit-overlay">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                    </div>
+                    <div class="unit-content">
+                        <h3>Unidade 2</h3>
+                        <p>Endereço</p>
+                        <p>Cidade</p>
+                        <div class="unit-features">
+                            <span class="feature-tag">Moderna</span>
+                            <span class="feature-tag">Estacionamento</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="unit-card">
+                    <div class="unit-image">
+                        <img src="imagens/unidade 3.png" alt="Unidade Sul">
+                        <div class="unit-overlay">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                    </div>
+                    <div class="unit-content">
+                        <h3>Unidade 3</h3>
+                        <p>Endereço</p>
+                        <p>Cidade</p>
+                        <div class="unit-features">
+                            <span class="feature-tag">Ampla</span>
+                            <span class="feature-tag">Estacionamento</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos Section -->
+    <section id="plans" class="plans">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossos Planos</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">Escolha o plano ideal para seus objetivos</p>
+            </div>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>MENSAL</h3>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/mês</span>
+                        </div>
+                    </div>
+                    <div class="plan-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Acesso a todas as unidades</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Avaliação física</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Aulas em grupo</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-times"></i>
+                            <span>Personal trainer</span>
+                        </div>
+                    </div>
+                    <button class="plan-button">
+                    <i class="fas fa-user-plus"></i>
+                         MATRICULE-SE
+                </button>
+                </div>
+
+                <div class="plan-card popular">
+                    <div class="popular-badge">MAIS POPULAR</div>
+                    <div class="plan-header">
+                        <h3>TRIMESTRAL</h3>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">79</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <div class="plan-discount">Economize R$ 240</div>
+                    </div>
+                    <div class="plan-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Acesso a todas as unidades</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Avaliação física</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Aulas em grupo</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>1 aula de personal/mês</span>
+                        </div>
+                    </div>
+                    <button class="plan-button">
+                        <i class="fas fa-crown"></i>
+                        Matricule-se
+                    </button>
+                </div>
+
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>ANUAL</h3>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">59</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <div class="plan-discount">Economie R$ 480</div>
+                    </div>
+                    <div class="plan-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Acesso a todas as unidades</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Avaliação física</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Aulas em grupo</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Personal trainer incluso</span>
+                        </div>
+                    </div>
+                    <button class="plan-button">
+                        <i class="fas fa-star"></i>
+                        Matricule-se
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>ACADEMIA</h2>
+                    <p>Transformando vidas através do fitness</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://wa.me/5511999999999" class="social-link" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Academia - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
